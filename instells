@@ -1,0 +1,10 @@
+Frontend
+npm create vite@latest
+npm i
+Backend
+npm init -y   
+npm install express mongoose dotenv
+ npm i nodemon -D
+ npm install cors
+ npm install -g nodemon
+npm install cookie-parser
